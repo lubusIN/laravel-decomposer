@@ -31,6 +31,12 @@ It also generates a standardized Markdown system report ready to copy or downloa
 - **PHP**: `^8.2` (PHP 8.2, 8.3, 8.4)
 - **Laravel**: `11.x`, `12.x`, and `13.x`
 
+> [!NOTE]
+> If you are on Laravel 10 or earlier (or PHP < 8.2), install the `1.x` release:
+> ```bash
+> composer require "lubusin/laravel-decomposer:^1.4"
+> ```
+
 ## Installation
 
 ### 1. Install via Composer
