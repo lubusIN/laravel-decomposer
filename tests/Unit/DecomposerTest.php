@@ -80,7 +80,7 @@ it('returns server environment details', function () {
 });
 
 it('returns laravel environment details', function () {
-    $laravelEnv = Decomposer::getLaravelEnv('1.4.0');
+    $laravelEnv = Decomposer::getLaravelEnv('2.0.0');
 
     expect($laravelEnv)->toBeArray()
         ->toHaveKeys([
@@ -92,7 +92,7 @@ it('returns laravel environment details', function () {
             'decomposer_version',
             'app_size',
         ])
-        ->and($laravelEnv['decomposer_version'])->toBe('1.4.0');
+        ->and($laravelEnv['decomposer_version'])->toBe('2.0.0');
 });
 
 it('generates report array and json', function () {
