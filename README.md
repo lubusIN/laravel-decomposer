@@ -96,10 +96,7 @@ The Docs can be found in the [Wiki](https://github.com/lubusIN/laravel-decompose
 - [Get Decomposer report as JSON](https://github.com/lubusIN/laravel-decomposer/wiki/Get-Report-as-JSON)
 
 
-## Local Development & Contributing
-
-Thank you for considering contributing to Laravel Decomposer! Please review the [contribution guidelines](contributing.md).
-
+## Local Development
 ### Setup for Local Package Development
 
 1. Clone the repository:
@@ -128,9 +125,45 @@ Thank you for considering contributing to Laravel Decomposer! Please review the 
    composer format # Auto-fixes formatting with Laravel Pint
    ```
 
-### Security
+## Support
 
-If you discover a security vulnerability within Laravel Decomposer, please email [info@lubus.in](mailto:info@lubus.in). All security issues will be promptly addressed.
+This is an open-source project built and maintained by [LUBUS](https://lubus.in) in our own time alongside client work. We respond when we can, and clear, reproducible reports get the fastest answers.
+
+* **Community Help:** Have a question, hit a bug, or want to suggest a feature? [Open an issue](../../issues) or [start a discussion](../../discussions) and we’ll point you in the right direction.
+* **Commercial Support:** Need dedicated assistance, custom development, or priority support for your organization? [Book a call](https://book.lubus.in/).
+* **Sponsor:** This project stays open and free. If it saves you time or powers your work, [sponsoring on GitHub](https://github.com/sponsors/lubusIN) buys us more time to ship improvements, fix issues faster, and share more tools with the community.
+
+## Contributing
+
+Contributions are welcome!
+
+* **Guidelines:** Review our [Contributing Guidelines](https://github.com/lubusIN/.github/blob/main/CONTRIBUTING.md) before getting started.
+* **Security:** Found a vulnerability? Please follow our [Security Policy](https://github.com/lubusIN/.github/blob/main/SECURITY.md) instead of opening a public issue.
+
+## More Laravel Solutions
+
+Explore more open-source tools we're building for the Laravel ecosystem.
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/lubusIN/laravel-playground">
+        <img src="https://raw.githubusercontent.com/lubusIN/laravel-playground/master/.github/assets/logo.svg" alt="Laravel Playground" height="50">
+      </a>
+      <br>
+      Run and experiment with Laravel entirely in your browser.
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/lubusIN/gymie">
+        <img src="https://raw.githubusercontent.com/lubusIN/gymie/v3.x/.github/assets/logo.svg" alt="Gymie" height="50">
+      </a>
+      <br>
+      Open-source gym and fitness club management platform built with Laravel.
+    </td>
+  </tr>
+</table>
+
+[Explore all LUBUS projects →](https://github.com/lubusIN)
 
 ## Meet Your Artisans
 
