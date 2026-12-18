@@ -321,6 +321,8 @@ class Decomposer
             '.git',
         ]);
 
+        $dir = rtrim($dir, '/\\');
+
         try {
             $directoryIterator = new RecursiveDirectoryIterator($dir, RecursiveDirectoryIterator::SKIP_DOTS);
             $iterator = new RecursiveIteratorIterator($directoryIterator);
@@ -331,8 +333,11 @@ class Decomposer
                     continue;
                 }
 
+                // Only match excluded folders inside the app, not in the path leading to it
+                $relativePath = substr($file->getPathname(), strlen($dir));
+
                 foreach ($excludedFolders as $excluded) {
-                    if (strpos($file->getPathname(), DIRECTORY_SEPARATOR.$excluded.DIRECTORY_SEPARATOR) !== false) {
+                    if (strpos($relativePath, DIRECTORY_SEPARATOR.$excluded.DIRECTORY_SEPARATOR) !== false) {
                         continue 2;
                     }
                 }

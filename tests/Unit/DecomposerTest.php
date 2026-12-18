@@ -137,3 +137,20 @@ it('returns unknown when decomposer version cannot be detected', function () {
     $version = Decomposer::getDecomposerVersion([], []);
     expect($version)->toBe('unknown');
 });
+
+it('calculates app size when the app path contains an excluded folder name', function () {
+    $root = sys_get_temp_dir().DIRECTORY_SEPARATOR.'decomposer-'.uniqid();
+    $basePath = $root.DIRECTORY_SEPARATOR.'storage'.DIRECTORY_SEPARATOR.'app';
+
+    mkdir($basePath.DIRECTORY_SEPARATOR.'vendor', 0777, true);
+    file_put_contents($basePath.DIRECTORY_SEPARATOR.'index.php', str_repeat('a', 10));
+    file_put_contents($basePath.DIRECTORY_SEPARATOR.'vendor'.DIRECTORY_SEPARATOR.'package.php', str_repeat('b', 100));
+
+    app()->setBasePath($basePath);
+
+    try {
+        expect(Decomposer::getLaravelEnv('1.4.0')['app_size'])->toBe('10 B');
+    } finally {
+        app('files')->deleteDirectory($root);
+    }
+});
